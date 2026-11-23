@@ -16,3 +16,6 @@ test -e {$HOME}/.iterm2_shell_integration.fish ; and source {$HOME}/.iterm2_shel
 if test -f ~/.orbstack/shell/init.fish
     source ~/.orbstack/shell/init.fish 2>/dev/null || :
 end
+test "$TERM_PROGRAM" = rex; and set -gx CLAUDE_CODE_FORCE_TERMINAL_IMAGES 1 # show-your-work: Claude Code images on in rex
+
+fish_add_path $HOME/.local/bin
