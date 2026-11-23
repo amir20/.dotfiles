@@ -5,3 +5,5 @@ npm-debug.log
 *~
 .direnv
 .envrc
+
+**/.claude/settings.local.json
