@@ -1,3 +1,5 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
 right_format = """$time"""
 
 
@@ -9,12 +11,21 @@ disabled = false
 
 [direnv]
 disabled = false
+format = '[$symbol$loaded]($style) '
+symbol = '◆'
+loaded_msg = ''
+unloaded_msg = '✗'
 
+# stack.yaml here is usually Docker Swarm, not Haskell
+[haskell]
+disabled = true
+
+[cmd_duration]
+show_notifications = true
 
 [time]
 disabled = false
-use_12hr = true
-time_format = '%_H:%M:%S'
+time_format = '%-I:%M %p'
 format = '[$time]($style)'
 
 [git_metrics]

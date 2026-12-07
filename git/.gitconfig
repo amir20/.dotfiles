@@ -17,7 +17,7 @@
 	followTags = true
 	autoSetupRemote = true
 [help]
-	autocorrect = 1
+	autocorrect = prompt
 [user]
 	name = Amir Raminfar
 	email = findamir@gmail.com
@@ -46,6 +46,7 @@
 [diff]
 	tool = difftastic
 	algorithm = histogram
+	colorMoved = default
 [difftool]
 	prompt = false
 [difftool "difftastic"]
@@ -83,3 +84,7 @@
 [branch]
 	autoSetupMerge = inherit
 	sort = -committerdate
+[tag]
+	sort = version:refname
+[column]
+	ui = auto

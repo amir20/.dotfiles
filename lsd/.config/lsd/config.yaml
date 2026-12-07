@@ -1,2 +1,6 @@
 sorting:
   dir-grouping: first
+blocks: [permission, size, date, git, name]
+date: relative
+hyperlink: auto
+size: short

@@ -1,0 +1,1 @@
+{ "name": "pr-watch", "version": "0.1.0", "description": "After Claude opens a PR, start a /loop that addresses its review comments and CI failures" }
